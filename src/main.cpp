@@ -22,6 +22,6 @@ int main(int argc, char* argv[]) {
 		std::cerr << "Exception: " << e.what() << "\n";
 		return 1;
 	}
-
+	std::cout << "Prob GO\n";
 	return 0;
 }
